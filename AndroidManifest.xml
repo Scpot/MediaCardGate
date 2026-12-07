@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.sofia.mediacardgate"
+    android:versionCode="4"
+    android:versionName="4.0">
+
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+
+    <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="35" />
+
+    <application android:label="媒体卡片白名单" android:hasCode="true">
+
+        <activity
+            android:name=".ConfigActivity"
+            android:exported="true"
+            android:label="媒体卡片白名单">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name=".WhitelistProvider"
+            android:authorities="com.sofia.mediacardgate.whitelist"
+            android:exported="true" />
+
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data android:name="xposeddescription" android:value="媒体卡片白名单：只有勾选的包能显示媒体卡片，其余一律不显示" />
+        <meta-data android:name="xposedminversion" android:value="93" />
+    </application>
+</manifest>
