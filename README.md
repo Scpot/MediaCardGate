@@ -65,5 +65,5 @@ build.sh                            一键构建 + 签名
 
 ## 说明
 
-- 只对 HyperOS（小米 13 / Android 13+ 实测）调过，其它 ROM 的媒体卡片实现不同，不保证生效。
+- 只对 HyperOS（Redmi Note 12 Turbo / Android 15 实测）调过，其它 ROM 的媒体卡片实现不同，不保证生效。
 - 模块不联网、不上传任何数据。清单里声明了 `QUERY_ALL_PACKAGES`（留给后续做「从已装应用里选包」），当前配置界面是手输包名，只做格式校验。
